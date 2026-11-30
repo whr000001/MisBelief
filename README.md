@@ -41,7 +41,7 @@ If you find our work interesting/helpful, please consider citing MisBelief:
 ```
 
 ## Questions?
-Feel free to open issues in this repository! Instead of emails, GitHub issues are much better at facilitating a conversation between you and our team to address your needs. You can also contact Herun Wan through *wanheruna at stu.xjtu.edu.cn*.
+Feel free to open issues in this repository! Instead of emails, GitHub issues are much better at facilitating a conversation between you and our team to address your needs. You can also contact Herun Wan through *wanherun at stu.xjtu.edu.cn*.
 
 ## Updating
 
@@ -49,7 +49,7 @@ Feel free to open issues in this repository! Instead of emails, GitHub issues ar
 #### 20261130
 - We have uploaded the cleaned codes
 - We have uploaded all resources on [Google Drive](https://drive.google.com/drive/folders/10-epFTBwUmjvbI15Z1GSqS7dwHXGcXAI?usp=sharing). You can download MisBelief.
-- We plan to write a berief guideline explaining how to employ MisBelief to evaluate your own model, as well as, how to employ DIS.
+- We plan to write a brief guideline explaining how to employ MisBelief to evaluate your own model, as well as, how to employ DIS.
 
 #### 20260821
   
